@@ -1,0 +1,61 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Universal API Change Detection & AI-Powered Migration Platform"
+readme = "README.md"
+authors = [
+    { name = "0xashishtiwari", email = "ashishinrewa@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.1",
+    "argon2-cffi>=25.1.0",
+    "celery>=5.7.0",
+    "email-validator>=2.4.0",
+    "fastapi>=0.168.1",
+    "httpx>=0.29.0",
+    "psycopg[binary]>=3.3.10",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pyjwt[crypto]>=2.15.1",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.5",
+    "redis>=8.2.1",
+    "sqlalchemy>=2.1.10",
+    "tree-sitter>=0.27.0",
+    "tree-sitter-c-sharp>=0.24.0",
+    "tree-sitter-go>=0.25.0",
+    "tree-sitter-java>=0.23.5",
+    "tree-sitter-javascript>=0.25.0",
+    "tree-sitter-php>=0.25.2",
+    "tree-sitter-ruby>=0.23.1",
+    "tree-sitter-typescript>=0.23.2",
+    "uvicorn[standard]>=0.57.0",
+]
+
+[project.scripts]
+# `uv run backend` starts the API server + Celery worker together
+# (see app/cli.py, delegated via src/backend); `inifore` is an alias.
+backend = "backend:main"
+inifore = "backend:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.7",
+]
+
+[tool.ruff]
+# Labelled scanner fixtures include intentionally malformed sources.
+extend-exclude = ["tests/fixtures"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"

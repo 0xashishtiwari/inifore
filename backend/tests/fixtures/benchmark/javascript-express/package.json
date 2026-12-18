@@ -1,0 +1,11 @@
+{
+  "name": "express-benchmark",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.19.0",
+    "axios": "^1.7.0",
+    "@sendgrid/mail": "^8.1.0",
+    "twilio": "^5.0.0",
+    "lodash": "^4.17.21"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "acme/billing-app",
+  "require": {
+    "php": "^8.2",
+    "guzzlehttp/guzzle": "^7.8",
+    "stripe/stripe-php": "^14.0",
+    "laravel/framework": "^11.0"
+  }
+}

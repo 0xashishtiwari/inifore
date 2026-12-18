@@ -1,0 +1,53 @@
+# Secrets / env files (never commit real credentials)
+.env
+.env.*
+!.env.example
+!.env.local.example
+frontend/.env.local
+backend/.env
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*credentials*
+*creds*
+
+# Dependencies / modules / virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[oc]
+
+# Build output
+.next/
+out/
+dist/
+build/
+*.egg-info
+*.tsbuildinfo
+next-env.d.ts
+coverage/
+.vercel/
+
+# Managed repository-import workspaces (cloned third-party sources, server-side only)
+backend/data/repository_imports/
+
+# Databases / local data
+*.db
+*.sqlite
+*.sqlite3
+
+# Caches / tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS / IDE / logs
+.DS_Store
+.idea/
+.vscode/
+*.log

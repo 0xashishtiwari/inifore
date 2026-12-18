@@ -1,0 +1,11 @@
+{
+  "name": "next-benchmark",
+  "version": "1.0.0",
+  "dependencies": {
+    "next": "14.2.0",
+    "react": "^18.3.0",
+    "resend": "^3.2.0",
+    "@supabase/supabase-js": "^2.44.0",
+    "twilio": "^5.0.0"
+  }
+}

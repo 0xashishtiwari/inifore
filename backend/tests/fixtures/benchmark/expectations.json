@@ -1,0 +1,90 @@
+{
+  "fixtures": {
+    "python-flask": {
+      "languages": ["python (Flask)"],
+      "expected_confirmed": [
+        {"provider_id": "stripe", "eligibility": "NEEDS_CONTRACT_DISCOVERY"},
+        {"hostname": "api.bank.example", "eligibility": "READY_TO_MONITOR"}
+      ],
+      "expected_detected_not_confirmed": [],
+      "expected_categories_present": [
+        "EXTERNAL_ASSET",
+        "EXTERNAL_LINK",
+        "CONFIGURATION_OR_DOCUMENTATION",
+        "EXTERNAL_SDK"
+      ],
+      "expected_unknown_present": true
+    },
+    "javascript-express": {
+      "languages": ["javascript (Express, CommonJS)"],
+      "expected_confirmed": [
+        {"provider_id": "sendgrid", "eligibility": "NEEDS_CONTRACT_DISCOVERY"},
+        {"hostname": "inventory.example.com", "eligibility": "READY_TO_MONITOR"},
+        {"hostname": "mail.provider.example", "eligibility": "READY_TO_MONITOR"}
+      ],
+      "expected_detected_not_confirmed": [],
+      "expected_categories_present": ["FRAMEWORK"],
+      "expected_unknown_present": false
+    },
+    "typescript-next": {
+      "languages": ["typescript (Next.js)"],
+      "expected_confirmed": [
+        {"provider_id": "resend", "eligibility": "NEEDS_CONTRACT_DISCOVERY"},
+        {"hostname": null, "provider_id": "supabase", "eligibility": "NEEDS_CONTRACT_DISCOVERY"}
+      ],
+      "expected_detected_not_confirmed": [],
+      "expected_categories_present": [
+        "FRAMEWORK",
+        "EXTERNAL_ASSET",
+        "EXTERNAL_LINK",
+        "CONFIGURATION_OR_DOCUMENTATION"
+      ],
+      "expected_unknown_present": true
+    },
+    "java-spring": {
+      "languages": ["java (Spring Boot)"],
+      "expected_confirmed": [
+        {"hostname": "api.bizbank.example", "eligibility": "READY_TO_MONITOR"}
+      ],
+      "expected_detected_not_confirmed": [
+        {"provider_id": "stripe"}
+      ],
+      "expected_categories_present": ["EXTERNAL_SDK"],
+      "expected_unknown_present": false
+    },
+    "go-service": {
+      "languages": ["go (gorilla/mux)"],
+      "expected_confirmed": [
+        {"hostname": "api.weather.example", "eligibility": "READY_TO_MONITOR"}
+      ],
+      "expected_detected_not_confirmed": [
+        {"provider_id": "aws"}
+      ],
+      "expected_categories_present": ["EXTERNAL_SDK"],
+      "expected_unknown_present": true
+    },
+    "php-laravel": {
+      "languages": ["php (Laravel)"],
+      "expected_confirmed": [
+        {"hostname": "api.biz.example", "eligibility": "READY_TO_MONITOR"}
+      ],
+      "expected_detected_not_confirmed": [
+        {"provider_id": "stripe"}
+      ],
+      "expected_categories_present": ["EXTERNAL_SDK"],
+      "expected_unknown_present": false
+    },
+    "ruby-rails": {
+      "languages": ["ruby (Rails)"],
+      "expected_confirmed": [
+        {"hostname": "api.weather.example", "eligibility": "READY_TO_MONITOR"},
+        {"hostname": "api.maps.example", "eligibility": "READY_TO_MONITOR"}
+      ],
+      "expected_detected_not_confirmed": [
+        {"provider_id": "twilio"}
+      ],
+      "expected_categories_present": ["EXTERNAL_SDK"],
+      "expected_unknown_present": false
+    }
+  }
+}

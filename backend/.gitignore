@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables / secrets (never commit .env)
+.env
+.env.*
+!.env.example
+
+# GitHub App / TLS private keys and local secret material
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Managed repository-import workspaces (cloned sources, server-side only)
+data/repository_imports/
+
+# Test / tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/

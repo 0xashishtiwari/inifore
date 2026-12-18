@@ -1,0 +1,5 @@
+flask>=3.0
+stripe>=10.0
+requests>=2.32
+twilio>=8.0
+sendgrid>=6.0
